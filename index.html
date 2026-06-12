@@ -99,9 +99,40 @@
             </div>
 
             <div class="bg-white p-6 rounded-xl shadow-md">
-                <h3 class="text-gray-700 font-bold mb-4 text-lg">
-                    Histórico de Variação Climática
-                </h3>
+                <div
+                    class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4"
+                >
+                    <h3 class="text-gray-700 font-bold text-lg">
+                        Histórico de Variação Climática
+                    </h3>
+
+                    <div
+                        class="inline-flex rounded-lg p-1 bg-gray-100 border border-gray-200"
+                    >
+                        <button
+                            id="btn-ao-vivo"
+                            data-periodo="ao-vivo"
+                            class="btn-filtro px-4 py-1.5 text-xs font-semibold rounded-md shadow-xs bg-white text-blue-600 transition-all duration-200 cursor-pointer"
+                        >
+                            Ao Vivo
+                        </button>
+                        <button
+                            id="btn-dia"
+                            data-periodo="dia"
+                            class="btn-filtro px-4 py-1.5 text-xs font-semibold rounded-md text-gray-600 hover:text-gray-900 transition-all duration-200 cursor-pointer"
+                        >
+                            24 Horas
+                        </button>
+                        <button
+                            id="btn-semana"
+                            data-periodo="semana"
+                            class="btn-filtro px-4 py-1.5 text-xs font-semibold rounded-md text-gray-600 hover:text-gray-900 transition-all duration-200 cursor-pointer"
+                        >
+                            7 Dias
+                        </button>
+                    </div>
+                </div>
+
                 <div class="relative h-[400px]">
                     <canvas id="graficoHistorico"></canvas>
                 </div>

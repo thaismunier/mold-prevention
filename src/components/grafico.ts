@@ -45,9 +45,13 @@ export function inicializarGrafico(): void {
 export function atualizarDadosGrafico(lista: ItemTelemetria[]): void {
     if (!graficoInstance) return;
 
+    graficoInstance.data.labels = [];
+    graficoInstance.data.datasets[0].data = [];
+    graficoInstance.data.datasets[1].data = [];
+
     graficoInstance.data.labels = lista.map((item) => item.horario);
     graficoInstance.data.datasets[0].data = lista.map((item) => item.umidade);
     graficoInstance.data.datasets[1].data = lista.map((item) => item.temperatura);
     
-    graficoInstance.update();
+    graficoInstance.update("none"); 
 }
